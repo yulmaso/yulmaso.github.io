@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<link rel="alternate" hreflang="en" href="../cv.html">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Резюме — Алексей Плотников, Android / KMP разработчик</title>
+<meta name="description" content="Резюме Алексея Плотникова, Android и Kotlin Multiplatform разработчика с 6+ годами коммерческого опыта.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo">aleksei<span>.kt</span></a>
+    <ul>
+      <li><a href="index.html">← Главная</a></li>
+      <li><a href="#experience">Опыт</a></li>
+      <li><a href="#skills">Навыки</a></li>
+      <li><a href="cv.pdf" class="nav-cv" download>PDF ↓</a></li>
+      <li><a href="../cv.html" class="lang">EN</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="cv">
+  <div class="cv-head">
+    <div>
+      <h1>Алексей Плотников</h1>
+      <div class="title">Android / Kotlin Multiplatform разработчик</div>
+      <div class="cv-contacts">
+        <span>📍 Белград, Сербия · удалённо / гибрид</span>
+        <a href="mailto:aleksei.plotnikov.dev@gmail.com">aleksei.plotnikov.dev@gmail.com</a>
+        <a href="https://t.me/yulmaso" target="_blank">Telegram @yulmaso</a>
+        <span>Английский C1 · русский родной</span>
+      </div>
+    </div>
+    <div class="cv-actions">
+      <a class="btn primary" href="cv.pdf" download>Скачать PDF</a>
+      <a class="btn ghost" href="#" onclick="window.print();return false;">Распечатать</a>
+    </div>
+  </div>
+
+  <h2>О себе</h2>
+  <p class="summary">Android и Kotlin Multiplatform разработчик с <b>6+ годами коммерческого опыта</b> в мобильных продуктах. Долгое время вёл полное техническое сопровождение Android-приложения Контур.Эльбы: поставлял фичи, улучшил crash-free до <b>99.8%</b>, перевёл крупную кодовую базу на Decompose. Сейчас в кросс-платформенной команде разрабатываю корпоративный мессенджер со сложной асинхронной бизнес-логикой и большим общим KMP-кодом.</p>
+
+  <h2 id="skills">Навыки</h2>
+  <dl class="skills">
+    <dt>Языки</dt><dd>Kotlin, Java</dd>
+    <dt>Android</dt><dd>Android SDK, Jetpack Compose, ViewModel, Navigation, Decompose</dd>
+    <dt>Мультиплатформа</dt><dd>Kotlin Multiplatform (KMP), Compose Multiplatform</dd>
+    <dt>Асинхронность</dt><dd>Coroutines, Flow, RxJava</dd>
+    <dt>Сеть</dt><dd>Retrofit, OkHttp, Ktor, WebSockets</dd>
+    <dt>DI</dt><dd>Koin, Dagger 2, Hilt</dd>
+    <dt>Базы данных</dt><dd>Room, SQLDelight</dd>
+    <dt>Тестирование</dt><dd>JUnit, Mockito, Mockk, Espresso, Kaspresso</dd>
+  </dl>
+
+  <h2 id="experience">Опыт работы</h2>
+
+  <div class="company">
+    <div class="company-head">
+      <h3>СКБ Контур · Android Developer</h3>
+      <span class="when">Апр 2022 — сейчас · удалённо</span>
+    </div>
+    <p class="desc"><a href="https://kontur.ru/about" target="_blank">СКБ Контур</a>: топ SaaS России, 48.5 млрд ₽ выручки, 3.1 млн пользователей, 30+ онлайн-продуктов для бизнеса.</p>
+
+    <div class="sub">
+      <div class="sub-head"><h4>Толк, мессенджер</h4><span class="when">Ноя 2025 — сейчас</span></div>
+      <p class="note"><a href="https://play.google.com/store/apps/details?id=ru.kontur.talk" target="_blank">Корпоративный мессенджер внутри платформы видеоконференций</a> · команда: 3 Android, 2 iOS</p>
+      <ul>
+        <li>Реализовал <b>флоу входа и авторизации</b> в Android-приложении; это моя выделенная зона ответственности.</li>
+        <li>Редизайн ключевых экранов: список чатов, комната, реакции, поиск, создание комнаты.</li>
+        <li>Настроил <b>KMP Outbox</b>: логику хранения и отправки исходящих сообщений.</li>
+        <li>Реализовал виртуальные ивенты в общем KMP-слое.</li>
+        <li>Настроил прогон тестов на CI.</li>
+        <li>Ревьюю merge request'ы коллег: конкурентность в корутинах, отмена, покрытие тестами, архитектурные контракты.</li>
+        <li>Каждый день работаю со сложной асинхронной логикой на Coroutines и Flow.</li>
+        <li>Активно внедряю Claude Code во все рабочие процессы.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <div class="sub-head"><h4>Контур.Эльба</h4><span class="when">Апр 2022 — окт 2025</span></div>
+      <p class="note"><a href="https://play.google.com/store/apps/details?id=com.kontur_elba" target="_blank">Онлайн-бухгалтерия для малого бизнеса</a> · полное техническое владение Android-приложением, плотная работа с бекендерами и аналитиками</p>
+      <ul>
+        <li>Поставил <b>десятки продуктовых фич</b> от начала до прода: редактирование и отправка документов, платёжки, дашборды, аутентификация, интеграции с маркетплейсами, пуши, модуль оценки приложения и другие.</li>
+        <li><b>Провёл полный переход приложения на Decompose</b> и снизил технический долг в крупнейших модулях.</li>
+        <li><b>Поднял crash-free до 99.8%</b>: систематический мониторинг в Sentry, группировка крашей, исправление первопричин.</li>
+        <li>Обновил Gradle-конфигурацию всего проекта, написал convention-плагины.</li>
+        <li><b>Опубликовал приложение в AppGallery и RuStore</b>: настроил flavors и HMS push-сервисы.</li>
+        <li>Проектировал контракты бекенд-API, координировал разработку с бекендерами и аналитиками.</li>
+        <li>Разбирал обращения пользователей, мониторил AppMetrica и Elastic, оперативно чинил проблемы на проде.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <div class="sub-head"><h4>Контур.Касса</h4><span class="when">2024 — 2025 · межкомандная стажировка</span></div>
+      <p class="note"><a href="https://play.google.com/store/apps/details?id=ru.kontur.cashbox" target="_blank">Приложение для кассовых терминалов</a> · команда: 9 Android</p>
+      <ul>
+        <li>Перевёл 10+ экранов с XML на Compose, обновил UI- и unit-тесты.</li>
+        <li>Разбивал одномодульное приложение на многомодульную архитектуру с Decompose.</li>
+        <li>Реализовал логику интеграции с железом.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <div class="sub-head"><h4>Мобильный отдел Контура</h4><span class="when">2024 — 2025 · межкомандная стажировка</span></div>
+      <p class="note">Инфраструктурные мобильные модули компании</p>
+      <ul>
+        <li>Инициировал и реализовал доработки KMP-модулей.</li>
+        <li>Сделал личный кабинет пользователя на Compose Multiplatform.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="company">
+    <div class="company-head">
+      <h3>Удобные решения · Android Developer</h3>
+      <span class="when">Сен 2020 — фев 2022 · гибрид, Екатеринбург</span>
+    </div>
+    <p class="desc"><a href="https://ds24.ru/" target="_blank">Удобные решения</a>: экосистема для ЖКХ (OICO, Диспетчер24) · команда: 2 Android, 1 iOS</p>
+    <ul>
+      <li>Поддерживал и развивал приложения для жильцов и сотрудников управляющих компаний.</li>
+      <li>Разрабатывал новые фичи и модернизировал легаси-код.</li>
+      <li>Интегрировал компоненты видеостриминга в реальном времени.</li>
+      <li>Создавал кастомные UI-компоненты на Android View.</li>
+      <li>Автоматизировал публикацию в Google Play.</li>
+      <li>Стек: Kotlin, Java, RxJava, Dagger 2, Retrofit, MVVM.</li>
+    </ul>
+  </div>
+
+  <h2>Пет-проект</h2>
+  <div class="sub">
+    <div class="sub-head"><h4>Сербско-русский словарь</h4><span class="when">Май 2020 — сейчас · Android и iOS</span></div>
+    <p class="note">
+      <a href="https://play.google.com/store/apps/details?id=com.touchbytouch.recnik_android" target="_blank">Google Play</a> ·
+      <a href="https://apps.apple.com/tr/app/сербско-русский-словарь/id6479360584" target="_blank">App Store</a>
+    </p>
+    <ul>
+      <li>Кроссплатформенное приложение для <b>2 000+ пользователей</b>, которые учат сербский.</li>
+      <li>Сделано на Kotlin Multiplatform и Compose Multiplatform.</li>
+    </ul>
+  </div>
+
+  <h2>Образование</h2>
+  <p class="summary"><b>Санкт-Петербургский государственный электротехнический университет «ЛЭТИ»</b><br>Бакалавр, Информационные системы и технологии, 2016 — 2020</p>
+
+  <h2>Дополнительно</h2>
+  <ul>
+    <li>Работаю на всю глубину стека: фичи, билд-инфраструктура, мониторинг, проектирование API, KMP.</li>
+    <li>Умею работать и как единоличный владелец приложения, и в больших командах (до 9 Android-разработчиков): код-ревью, общие модули, контракты API с бекендом и аналитиками.</li>
+    <li>Изучал смежные области: бекенд на Spring Boot и PHP, прототипирование UI, VPN и Telegram-боты.</li>
+    <li>Ценю чистый, расширяемый код, прозрачную культуру в команде и продукты, которые реально помогают людям.</li>
+  </ul>
+</main>
+
+<footer>© Алексей Плотников · <a href="index.html">на главную</a></footer>
+</body>
+</html>

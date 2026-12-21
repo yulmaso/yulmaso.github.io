@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="alternate" hreflang="ru" href="ru/index.html">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aleksei Plotnikov — Android / Kotlin Multiplatform Developer</title>
+<meta name="description" content="Android & Kotlin Multiplatform developer with 6+ years of commercial experience in B2B mobile products. Based in Belgrade, open to new roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo">aleksei<span>.kt</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="cv.html" class="nav-cv">CV →</a></li>
+      <li><a href="ru/index.html" class="lang">RU</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="wrap hero">
+  <div>
+    <div class="badge"><i></i> Open to new opportunities</div>
+    <h1>Hi, I'm Aleksei.<br>I build <span class="grad">Android &amp; KMP</span> apps.</h1>
+    <p class="lead">Android / Kotlin Multiplatform developer with <b>6+ years</b> of commercial experience in B2B mobile products. Now building an <b>enterprise messenger</b> at SKB Kontur with complex async logic and a large shared KMP codebase.</p>
+    <div class="cta">
+      <a class="btn primary" href="cv.html">View CV</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+    <div class="meta">📍 Belgrade, Serbia · remote / hybrid · English C1</div>
+  </div>
+
+  <div class="phone" aria-hidden="true">
+    <div class="chat-head">
+      <div class="ava">A</div>
+      <div><strong>Aleksei</strong><small>● online</small></div>
+    </div>
+    <div class="msgs" id="msgs"></div>
+    <div class="composer">Message…</div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="label">// 01 — about</div>
+    <h2>Numbers I'm proud of</h2>
+    <div class="stats reveal">
+      <div class="stat"><b>6+</b><span>years of commercial Android development</span></div>
+      <div class="stat"><b>99.8%</b><span>crash-free rate in Kontur.Elba</span></div>
+      <div class="stat"><b>3</b><span>product teams at Kontur, from owning an app end to end to a 9-person Android team</span></div>
+      <div class="stat"><b>2 000+</b><span>users of my Serbian–Russian dictionary app</span></div>
+    </div>
+    <div class="about reveal">
+      <div>
+        <p>For three and a half years I <b>owned the Android app of Kontur.Elba</b>, an online accounting service for small businesses: features, Gradle and build infrastructure, monitoring and releases. I designed API contracts together with backend engineers and analysts.</p>
+        <p>There I led a <b>10-part migration to Decompose</b> and brought the crash-free rate to <b>99.8%</b> through Sentry monitoring, crash grouping and root-cause fixes.</p>
+      </div>
+      <div>
+        <p>Since late 2025 I've been working on <b>Talk</b>, a corporate messenger inside a video-conferencing platform. I own the Android login and auth flows, built the <b>KMP Outbox</b> for outgoing messages and review my teammates' code, mostly around coroutine concurrency and architecture.</p>
+        <p>I care about clean, extensible code, transparent team culture and products that genuinely help people. Outside mobile I've tried Spring Boot and PHP backends, UI prototyping, VPN and Telegram bots.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="label">// 02 — experience</div>
+    <h2>Where I've worked</h2>
+
+    <div class="job reveal">
+      <div class="when">Apr 2022 — now<br>Remote</div>
+      <div>
+        <h3>SKB Kontur</h3>
+        <div class="role">Android Developer · a top Russian SaaS company, 30+ online business products</div>
+        <ul>
+          <li><b>Talk Messenger</b> (Nov 2025 — now), team of 3 Android + 2 iOS: Android auth flows, redesign of key screens, KMP Outbox, virtual events in shared code, tests on CI, code review.</li>
+          <li><b>Kontur.Elba</b> (Apr 2022 — Oct 2025): full ownership of the Android app. Dozens of shipped features, Decompose migration, 99.8% crash-free, distribution to devices without Google services.</li>
+          <li><b>Kontur.Kassa &amp; Mobile Dept</b> (2024 — 2025): XML → Compose migration, multi-module split, shared KMP modules.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job reveal">
+      <div class="when">Sep 2020 — Feb 2022<br>Yekaterinburg</div>
+      <div>
+        <h3>Convenient Solutions</h3>
+        <div class="role">Android Developer · housing &amp; utilities management apps</div>
+        <ul>
+          <li>Features and legacy modernization in apps for residents and property-management staff.</li>
+          <li>Real-time video streaming, custom Android View components, automated Google Play publishing.</li>
+        </ul>
+      </div>
+    </div>
+
+    <a class="btn ghost more" href="cv.html">Full CV with all details →</a>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="label">// 03 — projects</div>
+    <h2>Things I've built</h2>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="tag">work · Android + iOS · 2025 — now</div>
+        <h3>Talk Messenger</h3>
+        <p>Corporate messenger inside a video-conferencing platform. Shared KMP core with an outbox for outgoing messages; team of 3 Android and 2 iOS developers.</p>
+        <div class="chips"><span class="chip">KMP</span><span class="chip">Compose</span><span class="chip">Coroutines / Flow</span><span class="chip">Decompose</span><span class="chip">Koin</span></div>
+        <div class="card-links"><a href="https://play.google.com/store/apps/details?id=ru.kontur.talk" target="_blank">Google Play ↗</a></div>
+      </article>
+      <article class="card reveal">
+        <div class="tag">work · Android · 2022 — 2025</div>
+        <h3>Kontur.Elba</h3>
+        <p>Online accounting for small businesses. Documents, payment orders, ENS dashboard, marketplace integrations, push notifications and more.</p>
+        <div class="chips"><span class="chip">Compose</span><span class="chip">Decompose</span><span class="chip">Sentry</span><span class="chip">HMS</span><span class="chip">Gradle plugins</span></div>
+        <div class="card-links"><a href="https://play.google.com/store/apps/details?id=com.kontur_elba" target="_blank">Google Play ↗</a></div>
+      </article>
+      <article class="card reveal">
+        <div class="tag">pet project · Android + iOS · 2020 — now</div>
+        <h3>Serbian ⇄ Russian Dictionary</h3>
+        <p>A dictionary for people learning Serbian, with 2 000+ users. One codebase for both platforms.</p>
+        <div class="chips"><span class="chip">Kotlin Multiplatform</span><span class="chip">Compose Multiplatform</span></div>
+        <div class="card-links">
+          <a href="https://play.google.com/store/apps/details?id=com.touchbytouch.recnik_android" target="_blank">Google Play ↗</a>
+          <a href="https://apps.apple.com/tr/app/сербско-русский-словарь/id6479360584" target="_blank">App Store ↗</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="tag">work · Android · 2024 — 2025</div>
+        <h3>Kontur.Kassa</h3>
+        <p>POS terminal app, team of 9 Android developers. Moved 10+ screens from XML to Compose, split the app into modules and wrote hardware integration logic.</p>
+        <div class="chips"><span class="chip">Compose</span><span class="chip">Multi-module</span><span class="chip">Decompose</span></div>
+        <div class="card-links"><a href="https://play.google.com/store/apps/details?id=ru.kontur.cashbox" target="_blank">Google Play ↗</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="label">// 04 — stack</div>
+    <h2>What I work with</h2>
+    <div class="stack reveal">
+      <div><h4>LANGUAGES &amp; PLATFORMS</h4><div class="chips"><span class="chip">Kotlin</span><span class="chip">Java</span><span class="chip">Android SDK</span><span class="chip">KMP</span><span class="chip">Compose Multiplatform</span></div></div>
+      <div><h4>UI &amp; ARCHITECTURE</h4><div class="chips"><span class="chip">Jetpack Compose</span><span class="chip">ViewModel</span><span class="chip">Navigation</span><span class="chip">Decompose</span><span class="chip">Koin</span><span class="chip">Dagger 2</span><span class="chip">Hilt</span></div></div>
+      <div><h4>ASYNC &amp; DATA</h4><div class="chips"><span class="chip">Coroutines</span><span class="chip">Flow</span><span class="chip">RxJava</span><span class="chip">Retrofit</span><span class="chip">OkHttp</span><span class="chip">Ktor</span><span class="chip">WebSockets</span><span class="chip">Room</span><span class="chip">SQLDelight</span></div></div>
+      <div><h4>TESTING</h4><div class="chips"><span class="chip">JUnit</span><span class="chip">Mockito</span><span class="chip">Mockk</span><span class="chip">Espresso</span><span class="chip">Kaspresso</span></div></div>
+      <div><h4>TOOLING</h4><div class="chips"><span class="chip">Gradle convention plugins</span><span class="chip">CI</span><span class="chip">Sentry</span><span class="chip">AppMetrica</span><span class="chip">Claude Code</span></div></div>
+      <div><h4>EDUCATION</h4><p class="edu">B.Sc. Information Systems &amp; Technologies<br>Saint Petersburg Electrotechnical University (LETI), 2020</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="label">// 05 — contact</div>
+    <h2>Let's talk.</h2>
+    <p>I'm looking for an Android / KMP role. Remote or hybrid in Belgrade.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:aleksei.plotnikov.dev@gmail.com">✉ Email</a>
+      <a class="btn ghost" href="https://t.me/yulmaso" target="_blank">Telegram</a>
+      <a class="btn ghost" href="https://github.com/yulmaso" target="_blank">GitHub</a>
+      <a class="btn ghost" href="cv.html">CV</a>
+    </div>
+  </div>
+</section>
+
+<footer>© Aleksei Plotnikov · built with plain HTML/CSS · hosted on GitHub Pages</footer>
+
+<script>
+  const script = [
+    ['in',  'Hi! Are you open to new roles? 👋'],
+    ['out', 'Hey! Yes, I am 🙂'],
+    ['in',  'What do you work on?'],
+    ['out', 'Android + Kotlin Multiplatform. Currently an enterprise messenger.'],
+    ['in',  'Crash-free rate on your last app?'],
+    ['out', '99.8% 😎'],
+    ['in',  'Nice. Can we schedule a call?'],
+    ['out', 'Sure! My CV and contacts are below 👇'],
+  ];
+  const box = document.getElementById('msgs');
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  async function play(){
+    while(true){
+      box.innerHTML = '';
+      for (const [side, text] of script){
+        if (side === 'out'){
+          const t = document.createElement('div');
+          t.className = 'typing'; t.innerHTML = '<i></i><i></i><i></i>';
+          box.appendChild(t); await sleep(900); t.remove();
+        } else { await sleep(700); }
+        const m = document.createElement('div');
+        m.className = 'msg ' + side; m.textContent = text;
+        box.appendChild(m);
+        while (box.children.length > 9) box.firstChild.remove();
+        await sleep(500);
+      }
+      await sleep(4000);
+    }
+  }
+  play();
+
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }
+  }), {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

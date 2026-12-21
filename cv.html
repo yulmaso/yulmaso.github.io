@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV — Aleksei Plotnikov, Android / KMP Developer</title>
+<meta name="description" content="CV of Aleksei Plotnikov, Android and Kotlin Multiplatform developer with 6+ years of commercial experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo">aleksei<span>.kt</span></a>
+    <ul>
+      <li><a href="index.html">← Home</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="cv.pdf" class="nav-cv" download>PDF ↓</a></li>
+      <li><a href="ru/cv.html" class="lang">RU</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="cv">
+  <div class="cv-head">
+    <div>
+      <h1>Aleksei Plotnikov</h1>
+      <div class="title">Android / Kotlin Multiplatform Developer</div>
+      <div class="cv-contacts">
+        <span>📍 Belgrade, Serbia · remote / hybrid</span>
+        <a href="mailto:aleksei.plotnikov.dev@gmail.com">aleksei.plotnikov.dev@gmail.com</a>
+        <a href="https://t.me/yulmaso" target="_blank">Telegram @yulmaso</a>
+        <span>English C1 · Russian native</span>
+      </div>
+    </div>
+    <div class="cv-actions">
+      <a class="btn primary" href="cv.pdf" download>Download PDF</a>
+      <a class="btn ghost" href="#" onclick="window.print();return false;">Print</a>
+    </div>
+  </div>
+
+  <h2>Summary</h2>
+  <p class="summary">Android and Kotlin Multiplatform developer with <b>6+ years of commercial experience</b> in B2B mobile products, across three product teams at SKB Kontur. I owned the Kontur.Elba Android app end to end: shipped features, raised the crash-free rate to <b>99.8%</b> and migrated a large codebase to Decompose. Now I'm building an enterprise messenger in a cross-platform team, with complex async business logic and a large shared KMP codebase.</p>
+
+  <h2 id="skills">Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd>Kotlin, Java</dd>
+    <dt>Android</dt><dd>Android SDK, Jetpack Compose, ViewModel, Navigation, Decompose</dd>
+    <dt>Multiplatform</dt><dd>Kotlin Multiplatform (KMP), Compose Multiplatform</dd>
+    <dt>Async</dt><dd>Coroutines, Flow, RxJava</dd>
+    <dt>Networking</dt><dd>Retrofit, OkHttp, Ktor, WebSockets</dd>
+    <dt>DI</dt><dd>Koin, Dagger 2, Hilt</dd>
+    <dt>Databases</dt><dd>Room, SQLDelight</dd>
+    <dt>Testing</dt><dd>JUnit, Mockito, Mockk, Espresso, Kaspresso</dd>
+  </dl>
+
+  <h2 id="experience">Experience</h2>
+
+  <div class="company">
+    <div class="company-head">
+      <h3>SKB Kontur · Android Developer</h3>
+      <span class="when">Apr 2022 — present · Remote</span>
+    </div>
+    <p class="desc"><a href="https://kontur.ru/about" target="_blank">SKB Kontur</a>: a top SaaS company in Russia with 3.1M users and 30+ online business products.</p>
+
+    <div class="sub">
+      <div class="sub-head"><h4>Talk Messenger</h4><span class="when">Nov 2025 — present</span></div>
+      <p class="note"><a href="https://play.google.com/store/apps/details?id=ru.kontur.talk" target="_blank">Corporate messenger inside a video-conferencing platform</a> · team of 3 Android + 2 iOS</p>
+      <ul>
+        <li>Implemented <b>login and auth flows</b> for the Android app; this area is my defined responsibility.</li>
+        <li>Redesigned key screens: chat list, room view, reactions, search, room creation.</li>
+        <li>Set up the <b>KMP Outbox</b>, which stores and sends outgoing messages.</li>
+        <li>Implemented virtual events in the shared KMP layer.</li>
+        <li>Set up test runs on CI.</li>
+        <li>Review teammates' merge requests: coroutine concurrency, cancellation, test coverage, architectural contracts.</li>
+        <li>Work daily with complex async logic in Coroutines and Flow.</li>
+        <li>Brought Claude Code AI into all my workflows.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <div class="sub-head"><h4>Kontur.Elba</h4><span class="when">Apr 2022 — Oct 2025</span></div>
+      <p class="note"><a href="https://play.google.com/store/apps/details?id=com.kontur_elba" target="_blank">Online accounting for small businesses</a> · sole Android developer with full technical ownership of the platform</p>
+      <ul>
+        <li>Shipped <b>dozens of product features</b> end to end, including document editing, payment orders, dashboards, authentication, marketplace integrations, push notifications and an app rating module.</li>
+        <li><b>Led a full migration of the app to Decompose</b>, cutting technical debt across the largest modules.</li>
+        <li><b>Raised the crash-free rate to 99.8%</b> with systematic Sentry monitoring, crash grouping and root-cause fixes.</li>
+        <li>Reworked the whole project's Gradle configuration and wrote convention plugins.</li>
+        <li><b>Set up multi-store distribution</b>: product flavors and HMS push for devices without Google services.</li>
+        <li>Designed backend API contracts together with backend engineers and analysts.</li>
+        <li>Handled user support tickets, watched AppMetrica and Elastic logs, and fixed production issues proactively.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <div class="sub-head"><h4>Kontur.Kassa</h4><span class="when">2024 — 2025 · cross-team internship</span></div>
+      <p class="note"><a href="https://play.google.com/store/apps/details?id=ru.kontur.cashbox" target="_blank">POS terminal app</a> · team of 9 Android devs</p>
+      <ul>
+        <li>Migrated 10+ screens from XML to Compose and updated UI and unit tests.</li>
+        <li>Split a single-module architecture into modules with Decompose.</li>
+        <li>Implemented hardware integration logic.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <div class="sub-head"><h4>Kontur Mobile Department</h4><span class="when">2024 — 2025 · cross-team internship</span></div>
+      <p class="note">Shared infrastructure mobile modules</p>
+      <ul>
+        <li>Proposed and implemented improvements to KMP modules.</li>
+        <li>Built user account screens with Compose Multiplatform.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="company">
+    <div class="company-head">
+      <h3>Convenient Solutions · Android Developer</h3>
+      <span class="when">Sep 2020 — Feb 2022 · Hybrid, Yekaterinburg</span>
+    </div>
+    <p class="desc"><a href="https://ds24.ru/" target="_blank">Convenient Solutions</a>: an ecosystem for housing and utilities management (OICO, Dispatcher24) · team of 2 Android + 1 iOS</p>
+    <ul>
+      <li>Maintained and improved production apps for residents and property-management staff.</li>
+      <li>Built new features and modernized legacy code.</li>
+      <li>Integrated real-time video streaming components.</li>
+      <li>Built custom UI components with Android View.</li>
+      <li>Automated Google Play publishing.</li>
+      <li>Stack: Kotlin, Java, RxJava, Dagger 2, Retrofit, MVVM.</li>
+    </ul>
+  </div>
+
+  <h2>Pet project</h2>
+  <div class="sub">
+    <div class="sub-head"><h4>Serbian–Russian Dictionary</h4><span class="when">Mar 2020 — present · Android &amp; iOS</span></div>
+    <p class="note">
+      <a href="https://play.google.com/store/apps/details?id=com.touchbytouch.recnik_android" target="_blank">Google Play</a> ·
+      <a href="https://apps.apple.com/tr/app/сербско-русский-словарь/id6479360584" target="_blank">App Store</a>
+    </p>
+    <ul>
+      <li>Cross-platform dictionary app with <b>2 000+ users</b> learning Serbian.</li>
+      <li>Built with Kotlin Multiplatform and Compose Multiplatform.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <p class="summary"><b>Saint Petersburg State Electrotechnical University (LETI)</b><br>Bachelor of Information Systems and Technologies, 2020</p>
+
+  <h2>About me</h2>
+  <ul>
+    <li>Comfortable across the whole mobile stack: features, build infrastructure, monitoring, API design, KMP.</li>
+    <li>Work well both as the owner of a whole app and inside larger teams (up to 9 Android devs): code review, shared modules, API contracts with backend and analysts.</li>
+    <li>Tried adjacent areas: Spring Boot and PHP backends, UI prototyping, VPN and Telegram bots.</li>
+    <li>I value clean, extensible code, a transparent team culture and products that genuinely help people.</li>
+  </ul>
+</main>
+
+<footer>© Aleksei Plotnikov · <a href="index.html">back to home</a></footer>
+</body>
+</html>
